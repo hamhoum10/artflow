@@ -1,7 +1,7 @@
 # ArtFlow — Web
 
 ArtFlow is an online marketplace for art: artists publish their works, clients buy them, bid on them in auctions and book art events.
-This repo is the **web application** (Symfony). The same platform also has a [Java desktop app](https://github.com/hamhoum10/artflow-desktop) and a [mobile app](https://github.com/hamhoum10/artflow-mobile).
+This folder is the **web application** (Symfony). The same platform also has a [Java desktop app](../desktop) and a [mobile app](../mobile).
 
 ## Features
 

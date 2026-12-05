@@ -1,7 +1,7 @@
 # ArtFlow — Desktop
 
 Java desktop app of **ArtFlow**, an online marketplace for art. This part covers **stock management** for the artworks, stored in a MySQL database.
-The same platform also has a [web app](https://github.com/hamhoum10/artflow-web) and a [mobile app](https://github.com/hamhoum10/artflow-mobile).
+The same platform also has a [web app](../web) and a [mobile app](../mobile).
 
 ## Features
 
